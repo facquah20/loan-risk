@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "artifacts": {
+    "random_forest__baseline.joblib": {
+      "family": "random_forest",
+      "candidate": "baseline",
+      "selected": true,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "n_estimators": 250,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "validation_metrics": {
+        "accuracy": 0.7142857142857143,
+        "precision": 0.7142857142857143,
+        "recall": 0.5421686746987951,
+        "f1": 0.6164383561643836,
+        "roc_auc": 0.7422433095212709,
+        "average_precision": 0.6498144909385432
+      },
+      "test_metrics": {
+        "accuracy": 0.6938775510204082,
+        "precision": 0.6774193548387096,
+        "recall": 0.5121951219512195,
+        "f1": 0.5833333333333334,
+        "roc_auc": 0.7833761232349166,
+        "average_precision": 0.6945102763296702
+      },
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "46adcc622c55b5450f433d93745d07340eb581994d1f2e14350deab794c5ae61",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2"
+      }
+    },
+    "random_forest__depth_16_leaf_2.joblib": {
+      "family": "random_forest",
+      "candidate": "depth_16_leaf_2",
+      "selected": false,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "n_estimators": 250,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": 16,
+        "min_samples_leaf": 2
+      },
+      "validation_metrics": {
+        "accuracy": 0.7193877551020408,
+        "precision": 0.7258064516129032,
+        "recall": 0.5421686746987951,
+        "f1": 0.6206896551724138,
+        "roc_auc": 0.7348331378611792,
+        "average_precision": 0.6578981003341957
+      },
+      "test_metrics": null,
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "c7d339854b7ba56433c1828948b69975b0c971bf4465ed3365ae17d081b84bee",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2"
+      }
+    },
+    "random_forest__depth_10_leaf_4.joblib": {
+      "family": "random_forest",
+      "candidate": "depth_10_leaf_4",
+      "selected": false,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "n_estimators": 250,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": 10,
+        "min_samples_leaf": 4
+      },
+      "validation_metrics": {
+        "accuracy": 0.6989795918367347,
+        "precision": 0.6818181818181818,
+        "recall": 0.5421686746987951,
+        "f1": 0.6040268456375839,
+        "roc_auc": 0.7379251519351744,
+        "average_precision": 0.6869647436532581
+      },
+      "test_metrics": null,
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "7e01a9a6ecbcb133006930fb568e23cb0cbe40c1674d0537a58521d98a4f13d9",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2"
+      }
+    },
+    "random_forest__selected.joblib": {
+      "family": "random_forest",
+      "candidate": "baseline",
+      "selected": true,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "n_estimators": 250,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": -1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "validation_metrics": {
+        "accuracy": 0.7142857142857143,
+        "precision": 0.7142857142857143,
+        "recall": 0.5421686746987951,
+        "f1": 0.6164383561643836,
+        "roc_auc": 0.7422433095212709,
+        "average_precision": 0.6498144909385432
+      },
+      "test_metrics": {
+        "accuracy": 0.6938775510204082,
+        "precision": 0.6774193548387096,
+        "recall": 0.5121951219512195,
+        "f1": 0.5833333333333334,
+        "roc_auc": 0.7833761232349166,
+        "average_precision": 0.6945102763296702
+      },
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "46adcc622c55b5450f433d93745d07340eb581994d1f2e14350deab794c5ae61",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2"
+      }
+    },
+    "xgboost__baseline.joblib": {
+      "family": "xgboost",
+      "candidate": "baseline",
+      "selected": false,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 1.0,
+        "random_state": 42,
+        "n_jobs": 4,
+        "verbosity": 0
+      },
+      "validation_metrics": {
+        "accuracy": 0.7295918367346939,
+        "precision": 0.7083333333333334,
+        "recall": 0.6144578313253012,
+        "f1": 0.6580645161290323,
+        "roc_auc": 0.7457084977076448,
+        "average_precision": 0.6555068952420804
+      },
+      "test_metrics": null,
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "69e5ac03b033808a1fd8f7048bfc5e914dea8a875ad50e7f0e8e6af2eb0d18a4",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2",
+        "xgboost": "3.4.1"
+      }
+    },
+    "xgboost__shallow_regularized.joblib": {
+      "family": "xgboost",
+      "candidate": "shallow_regularized",
+      "selected": true,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "max_depth": 2,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 2.0,
+        "random_state": 42,
+        "n_jobs": 4,
+        "verbosity": 0
+      },
+      "validation_metrics": {
+        "accuracy": 0.7091836734693877,
+        "precision": 0.6805555555555556,
+        "recall": 0.5903614457831325,
+        "f1": 0.632258064516129,
+        "roc_auc": 0.7481607847318478,
+        "average_precision": 0.6586625271207767
+      },
+      "test_metrics": {
+        "accuracy": 0.6989795918367347,
+        "precision": 0.6533333333333333,
+        "recall": 0.5975609756097561,
+        "f1": 0.6242038216560509,
+        "roc_auc": 0.7895806589644844,
+        "average_precision": 0.7196812726803148
+      },
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "127d46328a910e7f209dcf4188c048acb8976358d4b5b0d6d1b200b8b0372c10",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2",
+        "xgboost": "3.4.1"
+      }
+    },
+    "xgboost__deeper.joblib": {
+      "family": "xgboost",
+      "candidate": "deeper",
+      "selected": false,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "min_child_weight": 1,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 1.0,
+        "random_state": 42,
+        "n_jobs": 4,
+        "verbosity": 0
+      },
+      "validation_metrics": {
+        "accuracy": 0.7091836734693877,
+        "precision": 0.6710526315789473,
+        "recall": 0.6144578313253012,
+        "f1": 0.6415094339622641,
+        "roc_auc": 0.7377119095852436,
+        "average_precision": 0.6615852798858085
+      },
+      "test_metrics": null,
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "8149d3fa2447ffaffbaeb095f7d48a47ad8ac889303f5160a56292c4b66aec6b",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2",
+        "xgboost": "3.4.1"
+      }
+    },
+    "xgboost__selected.joblib": {
+      "family": "xgboost",
+      "candidate": "shallow_regularized",
+      "selected": true,
+      "pipeline_includes_preprocessing": true,
+      "model_parameters": {
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "max_depth": 2,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 2.0,
+        "random_state": 42,
+        "n_jobs": 4,
+        "verbosity": 0
+      },
+      "validation_metrics": {
+        "accuracy": 0.7091836734693877,
+        "precision": 0.6805555555555556,
+        "recall": 0.5903614457831325,
+        "f1": 0.632258064516129,
+        "roc_auc": 0.7481607847318478,
+        "average_precision": 0.6586625271207767
+      },
+      "test_metrics": {
+        "accuracy": 0.6989795918367347,
+        "precision": 0.6533333333333333,
+        "recall": 0.5975609756097561,
+        "f1": 0.6242038216560509,
+        "roc_auc": 0.7895806589644844,
+        "average_precision": 0.7196812726803148
+      },
+      "validation_selection_metric": "roc_auc",
+      "training_rows": 1568,
+      "validation_rows": 196,
+      "test_rows": 196,
+      "target_column": "loan_default",
+      "positive_class": 1,
+      "classes": [
+        0,
+        1
+      ],
+      "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+      "artifact_sha256": "127d46328a910e7f209dcf4188c048acb8976358d4b5b0d6d1b200b8b0372c10",
+      "software_versions": {
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "pandas": "3.1.2",
+        "xgboost": "3.4.1"
+      }
+    }
+  },
+  "selected_models": {
+    "random_forest": "random_forest__selected.joblib",
+    "xgboost": "xgboost__selected.joblib"
+  },
+  "updated_at_utc": "2026-12-02T06:57:42.988975+00:00",
+  "target_column": "loan_default",
+  "positive_class": 1,
+  "input_features": [
+    {
+      "name": "age",
+      "dtype": "float64"
+    },
+    {
+      "name": "gender",
+      "dtype": "str"
+    },
+    {
+      "name": "marital_status",
+      "dtype": "str"
+    },
+    {
+      "name": "dependents",
+      "dtype": "int64"
+    },
+    {
+      "name": "education",
+      "dtype": "str"
+    },
+    {
+      "name": "employment_status",
+      "dtype": "str"
+    },
+    {
+      "name": "years_employed",
+      "dtype": "float64"
+    },
+    {
+      "name": "region",
+      "dtype": "str"
+    },
+    {
+      "name": "monthly_income_ghs",
+      "dtype": "float64"
+    },
+    {
+      "name": "loan_purpose",
+      "dtype": "str"
+    },
+    {
+      "name": "loan_amount_ghs",
+      "dtype": "float64"
+    },
+    {
+      "name": "loan_term_months",
+      "dtype": "int64"
+    },
+    {
+      "name": "interest_rate_pct",
+      "dtype": "float64"
+    },
+    {
+      "name": "credit_score",
+      "dtype": "float64"
+    },
+    {
+      "name": "previous_loans",
+      "dtype": "int64"
+    },
+    {
+      "name": "late_payments_12m",
+      "dtype": "int64"
+    },
+    {
+      "name": "existing_debt_ghs",
+      "dtype": "float64"
+    },
+    {
+      "name": "has_collateral",
+      "dtype": "str"
+    },
+    {
+      "name": "owns_home",
+      "dtype": "str"
+    },
+    {
+      "name": "savings_balance_ghs",
+      "dtype": "float64"
+    },
+    {
+      "name": "application_channel",
+      "dtype": "str"
+    },
+    {
+      "name": "application_year",
+      "dtype": "float64"
+    },
+    {
+      "name": "application_month",
+      "dtype": "float64"
+    }
+  ],
+  "data_sha256": "96a81cb8648e844d47c3d3d17f50838e7eef2d2493ecac6464ff3b3e20cf9908",
+  "split": {
+    "strategy": "stratified random",
+    "random_state_first_split": 42,
+    "random_state_second_split": 43,
+    "training_rows": 1568,
+    "validation_rows": 196,
+    "test_rows": 196
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "pandas": "3.1.2",
+    "xgboost": "3.4.1"
+  }
+}
